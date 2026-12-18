@@ -1,0 +1,9 @@
+ Destination Port, Flow Duration, Total Fwd Packets, Total Backward Packets,Flow Bytes/s, Flow Packets/s, Fwd Header Length, Fwd Header Length, Label
+80,5000000,10,8,1200.5,3.6,200,200,BENIGN
+443,2500000,14,12,5300.0,10.4,280,280,BENIGN
+53,30000,1,1,2000.0,66.6,20,20,BENIGN
+22,40,1,0,Infinity,Infinity,20,20,BENIGN
+8080,3,1,1,0,666666.6,20,20,PortScan
+21,15,1,1,NaN,133333.3,20,20,PortScan
+80,9000000,200,3,900.0,22.5,4000,4000,DDoS
+80,1200000,6,5,800.0,9.1,120,120,Web Attack – Brute Force

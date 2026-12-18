@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+# Datasets are large; download them locally (see data/README.md)
+data/*
+!data/README.md
+reports/
+.env
